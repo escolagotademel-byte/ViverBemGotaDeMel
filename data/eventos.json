@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-07T22:24:43+00:00",
+  "atualizadoEm": "2026-12-08T21:05:14+00:00",
   "fontes": [
     "APPAI",
     "SESC"
@@ -29,26 +29,26 @@
       "category": "cultura"
     },
     {
-      "id": "sesc-81463d0dbc20",
-      "titulo": "Nama Pariret – Mawaca em Cena",
+      "id": "sesc-99f96453a70c",
+      "titulo": "Mawaca – Nama Pariret",
       "data": "2026-12-08",
       "horario": "",
       "local": "",
-      "descricao": "Nama Pariret – Mawaca em Cena. Programação cultural do Sesc RJ. Confirme horários, ingressos e possíveis alterações no site oficial.",
+      "descricao": "Mawaca – Nama Pariret. Programação cultural do Sesc RJ. Confirme horários, ingressos e possíveis alterações no site oficial.",
       "fonte": "SESC",
       "link": "https://cultura.sescrio.org.br/programacao",
-      "imagem": "assets/eventos/teatro.svg",
-      "categoria": "teatro",
+      "imagem": "assets/eventos/cultura.svg",
+      "categoria": "cultura",
       "imagemIlustrativa": true,
-      "title": "Nama Pariret – Mawaca em Cena",
+      "title": "Mawaca – Nama Pariret",
       "date": "2026-12-08",
       "time": "",
       "location": "",
-      "description": "Nama Pariret – Mawaca em Cena. Programação cultural do Sesc RJ. Confirme horários, ingressos e possíveis alterações no site oficial.",
+      "description": "Mawaca – Nama Pariret. Programação cultural do Sesc RJ. Confirme horários, ingressos e possíveis alterações no site oficial.",
       "source": "SESC",
       "url": "https://cultura.sescrio.org.br/programacao",
-      "image": "assets/eventos/teatro.svg",
-      "category": "teatro"
+      "image": "assets/eventos/cultura.svg",
+      "category": "cultura"
     },
     {
       "id": "sesc-b69adf100578",
