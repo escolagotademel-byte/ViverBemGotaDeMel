@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-24T16:03:13+00:00",
+  "atualizadoEm": "2026-12-25T16:11:33+00:00",
   "fontes": [
     "APPAI",
     "SESC"
@@ -7,9 +7,9 @@
   "imagemAviso": "As imagens são ilustrativas. Confirme os dados no site oficial.",
   "eventos": [
     {
-      "id": "sesc-56d2ad6a3cde",
+      "id": "sesc-3e0930fb3b1c",
       "titulo": "Fabulações Matriciais",
-      "data": "2026-12-24",
+      "data": "2026-12-25",
       "horario": "",
       "local": "",
       "descricao": "Fabulações Matriciais. Programação cultural do Sesc RJ. Confirme horários, ingressos e possíveis alterações no site oficial.",
@@ -19,7 +19,7 @@
       "categoria": "cultura",
       "imagemIlustrativa": true,
       "title": "Fabulações Matriciais",
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "time": "",
       "location": "",
       "description": "Fabulações Matriciais. Programação cultural do Sesc RJ. Confirme horários, ingressos e possíveis alterações no site oficial.",
@@ -29,9 +29,9 @@
       "category": "cultura"
     },
     {
-      "id": "sesc-b37df6fbbc84",
+      "id": "sesc-c58574bb96cb",
       "titulo": "Mais Belo é o Rio que Corre",
-      "data": "2026-12-24",
+      "data": "2026-12-25",
       "horario": "",
       "local": "",
       "descricao": "Mais Belo é o Rio que Corre. Programação cultural do Sesc RJ. Confirme horários, ingressos e possíveis alterações no site oficial.",
@@ -41,7 +41,7 @@
       "categoria": "cultura",
       "imagemIlustrativa": true,
       "title": "Mais Belo é o Rio que Corre",
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "time": "",
       "location": "",
       "description": "Mais Belo é o Rio que Corre. Programação cultural do Sesc RJ. Confirme horários, ingressos e possíveis alterações no site oficial.",
@@ -51,9 +51,9 @@
       "category": "cultura"
     },
     {
-      "id": "sesc-e840ce79e53b",
+      "id": "sesc-833623f4b4f3",
       "titulo": "Notícias do Brasil",
-      "data": "2026-12-24",
+      "data": "2026-12-25",
       "horario": "",
       "local": "",
       "descricao": "Notícias do Brasil. Programação cultural do Sesc RJ. Confirme horários, ingressos e possíveis alterações no site oficial.",
@@ -63,7 +63,7 @@
       "categoria": "cultura",
       "imagemIlustrativa": true,
       "title": "Notícias do Brasil",
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "time": "",
       "location": "",
       "description": "Notícias do Brasil. Programação cultural do Sesc RJ. Confirme horários, ingressos e possíveis alterações no site oficial.",
