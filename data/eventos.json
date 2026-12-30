@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-29T16:55:04+00:00",
+  "atualizadoEm": "2026-12-30T19:37:35+00:00",
   "fontes": [
     "APPAI",
     "SESC"
@@ -7,9 +7,9 @@
   "imagemAviso": "As imagens são ilustrativas. Confirme os dados no site oficial.",
   "eventos": [
     {
-      "id": "sesc-01ad29f3aa29",
+      "id": "sesc-d5120a08854d",
       "titulo": "Mais Belo é o Rio que Corre",
-      "data": "2026-12-29",
+      "data": "2026-12-30",
       "horario": "",
       "local": "",
       "descricao": "Mais Belo é o Rio que Corre. Programação cultural do Sesc RJ. Confirme horários, ingressos e possíveis alterações no site oficial.",
@@ -19,7 +19,7 @@
       "categoria": "cultura",
       "imagemIlustrativa": true,
       "title": "Mais Belo é o Rio que Corre",
-      "date": "2026-12-29",
+      "date": "2026-12-30",
       "time": "",
       "location": "",
       "description": "Mais Belo é o Rio que Corre. Programação cultural do Sesc RJ. Confirme horários, ingressos e possíveis alterações no site oficial.",
@@ -29,9 +29,9 @@
       "category": "cultura"
     },
     {
-      "id": "sesc-6de8ffb1bac8",
+      "id": "sesc-68a20d521699",
       "titulo": "Notícias do Brasil",
-      "data": "2026-12-29",
+      "data": "2026-12-30",
       "horario": "",
       "local": "",
       "descricao": "Notícias do Brasil. Programação cultural do Sesc RJ. Confirme horários, ingressos e possíveis alterações no site oficial.",
@@ -41,7 +41,7 @@
       "categoria": "cultura",
       "imagemIlustrativa": true,
       "title": "Notícias do Brasil",
-      "date": "2026-12-29",
+      "date": "2026-12-30",
       "time": "",
       "location": "",
       "description": "Notícias do Brasil. Programação cultural do Sesc RJ. Confirme horários, ingressos e possíveis alterações no site oficial.",
